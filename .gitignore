@@ -1,0 +1,9 @@
+.venv
+venv
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Local scratch work. The folder stays; the notebooks do not get pushed.
+notebooks/scratch/*.ipynb
