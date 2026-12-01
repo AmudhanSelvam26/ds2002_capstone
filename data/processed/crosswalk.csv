@@ -1,0 +1,146 @@
+espn_id,location,display_name,conference_id,norm,torvik_team,match_how
+222,Villanova,Villanova Wildcats,4,villanova,Villanova,exact
+87,Notre Dame,Notre Dame Fighting Irish,2,notre dame,Notre Dame,exact
+57,Florida,Florida Gators,23,florida,Florida,exact
+2390,Miami,Miami Hurricanes,2,miami,Miami FL,manual
+150,Duke,Duke Blue Devils,2,duke,Duke,exact
+349,Army,Army Black Knights,22,army,Army,exact
+97,Louisville,Louisville Cardinals,2,louisville,Louisville,exact
+236,Chattanooga,Chattanooga Mocs,24,chattanooga,Chattanooga,exact
+228,Clemson,Clemson Tigers,2,clemson,Clemson,exact
+56,Stetson,Stetson Hatters,46,stetson,Stetson,exact
+153,North Carolina,North Carolina Tar Heels,2,north carolina,North Carolina,exact
+2717,Western Carolina,Western Carolina Catamounts,24,western carolina,Western Carolina,exact
+183,Syracuse,Syracuse Orange,2,syracuse,Syracuse,exact
+2441,New Haven,New Haven Chargers,19,new haven,New Haven,exact
+221,Pittsburgh,Pittsburgh Panthers,2,pittsburgh,Pittsburgh,exact
+2520,Rider,Rider Broncs,13,rider,Rider,exact
+152,NC State,NC State Wolfpack,2,nc state,N.C. State,normalize
+2097,Campbell,Campbell Fighting Camels,10,campbell,Campbell,exact
+2567,SMU,SMU Mustangs,2,smu,SMU,exact
+2582,Southern,Southern Jaguars,26,southern,Southern,exact
+25,California,California Golden Bears,2,california,California,exact
+2001,Adams State,Adams State Grizzlies,,adams state,,unmatched
+154,Wake Forest,Wake Forest Demon Deacons,2,wake forest,Wake Forest,exact
+2379,Maryland Eastern Shore,Maryland Eastern Shore Hawks,16,maryland eastern shore,Maryland Eastern Shore,exact
+50,Florida A&M,Florida A&M Rattlers,26,florida a and m,Florida A&M,exact
+52,Florida State,Florida State Seminoles,2,florida state,Florida St.,normalize
+24,Stanford,Stanford Cardinal,2,stanford,Stanford,exact
+331,Eastern Washington,Eastern Washington Eagles,5,eastern washington,Eastern Washington,exact
+258,Virginia,Virginia Cavaliers,2,virginia,Virginia,exact
+2182,Drexel,Drexel Dragons,10,drexel,Drexel,exact
+259,Virginia Tech,Virginia Tech Hokies,2,virginia tech,Virginia Tech,exact
+2154,Coppin State,Coppin State Eagles,16,coppin state,Coppin St.,normalize
+59,Georgia Tech,Georgia Tech Yellow Jackets,2,georgia tech,Georgia Tech,exact
+2261,Hampton,Hampton Pirates,10,hampton,Hampton,exact
+103,Boston College,Boston College Eagles,2,boston college,Boston College,exact
+2681,Wagner,Wagner Seahawks,19,wagner,Wagner,exact
+2515,Radford,Radford Highlanders,6,radford,Radford,exact
+324,Coastal Carolina,Coastal Carolina Chanticleers,27,coastal carolina,Coastal Carolina,exact
+238,Vanderbilt,Vanderbilt Commodores,23,vanderbilt,Vanderbilt,exact
+2382,Mercer,Mercer Bears,24,mercer,Mercer,exact
+2385,Mercyhurst,Mercyhurst Lakers,19,mercyhurst,Mercyhurst,exact
+2115,Central Connecticut,Central Connecticut Blue Devils,19,central connecticut,Central Connecticut,exact
+2084,Buffalo,Buffalo Bulls,14,buffalo,Buffalo,exact
+2678,VMI,VMI Keydets,24,vmi,VMI,exact
+111,Northeastern,Northeastern Huskies,10,northeastern,Northeastern,exact
+113,Massachusetts,Massachusetts Minutemen,14,massachusetts,Massachusetts,exact
+290,Georgia Southern,Georgia Southern Eagles,27,georgia southern,Georgia Southern,exact
+2193,East Tennessee State,East Tennessee State Buccaneers,24,east tennessee state,East Tennessee St.,normalize
+2747,Wofford,Wofford Terriers,24,wofford,Wofford,exact
+44,American University,American University Eagles,22,american university,American,manual
+2653,Troy,Troy Trojans,27,troy,Troy,exact
+2473,Oakland,Oakland Golden Grizzlies,45,oakland,Oakland,exact
+2413,Morehead State,Morehead State Eagles,20,morehead state,Morehead St.,normalize
+8,Arkansas,Arkansas Razorbacks,23,arkansas,Arkansas,exact
+248,Houston,Houston Cougars,8,houston,Houston,exact
+213,Penn State,Penn State Nittany Lions,7,penn state,Penn St.,normalize
+2454,North Florida,North Florida Ospreys,46,north florida,North Florida,exact
+84,Indiana,Indiana Hoosiers,7,indiana,Indiana,exact
+2197,Eastern Illinois,Eastern Illinois Panthers,20,eastern illinois,Eastern Illinois,exact
+155,North Dakota,North Dakota Fighting Hawks,49,north dakota,North Dakota,exact
+242,Rice,Rice Owls,62,rice,Rice,exact
+127,Michigan State,Michigan State Spartans,7,michigan state,Michigan St.,normalize
+2083,Bucknell,Bucknell Bison,22,bucknell,Bucknell,exact
+2294,Iowa,Iowa Hawkeyes,7,iowa,Iowa,exact
+2198,Eastern Kentucky,Eastern Kentucky Colonels,30,eastern kentucky,Eastern Kentucky,exact
+2506,Presbyterian,Presbyterian Blue Hose,6,presbyterian,Presbyterian,exact
+2751,Wyoming,Wyoming Cowboys,44,wyoming,Wyoming,exact
+2127,Charleston Southern,Charleston Southern Buccaneers,6,charleston southern,Charleston Southern,exact
+2504,Prairie View A&M,Prairie View A&M Panthers,26,prairie view a and m,Prairie View A&M,exact
+30,USC,USC Trojans,7,usc,USC,exact
+2569,South Carolina State,South Carolina State Bulldogs,16,south carolina state,South Carolina St.,normalize
+2565,SIU Edwardsville,SIU Edwardsville Cougars,20,siu edwardsville,SIU Edwardsville,exact
+120,Maryland,Maryland Terrapins,7,maryland,Maryland,exact
+2453,North Alabama,North Alabama Lions,30,north alabama,North Alabama,exact
+357,Texas A&M-Corpus Christi,Texas A&M-Corpus Christi Islanders,25,texas a and m corpus christi,Texas A&M Corpus Chris,manual
+46,Georgetown,Georgetown Hoyas,4,georgetown,Georgetown,exact
+2086,Butler,Butler Bulldogs,4,butler,Butler,exact
+116,Mount St. Mary's,Mount St. Mary's Mountaineers,13,mount state marys,Mount St. Mary's,exact
+61,Georgia,Georgia Bulldogs,23,georgia,Georgia,exact
+2439,UNLV,UNLV Rebels,44,unlv,UNLV,exact
+2050,Ball State,Ball State Cardinals,14,ball state,Ball St.,normalize
+2427,UNC Asheville,UNC Asheville Bulldogs,6,unc asheville,UNC Asheville,exact
+253,Southern Utah,Southern Utah Thunderbirds,5,southern utah,Southern Utah,exact
+3101,Utah Tech,Utah Tech Trailblazers,5,utah tech,Utah Tech,exact
+235,Memphis,Memphis Tigers,62,memphis,Memphis,exact
+2599,St. John's,St. John's Red Storm,4,state johns,St. John's,exact
+160,New Hampshire,New Hampshire Wildcats,1,new hampshire,New Hampshire,exact
+2643,The Citadel,The Citadel Bulldogs,24,the citadel,The Citadel,exact
+257,Richmond,Richmond Spiders,3,richmond,Richmond,exact
+295,Old Dominion,Old Dominion Monarchs,27,old dominion,Old Dominion,exact
+356,Illinois,Illinois Fighting Illini,7,illinois,Illinois,exact
+2450,Norfolk State,Norfolk State Spartans,16,norfolk state,Norfolk St.,normalize
+2405,Monmouth,Monmouth Hawks,10,monmouth,Monmouth,exact
+198,Oral Roberts,Oral Roberts Golden Eagles,49,oral roberts,Oral Roberts,exact
+300,UC Irvine,UC Irvine Anteaters,9,uc irvine,UC Irvine,exact
+164,Rutgers,Rutgers Scarlet Knights,7,rutgers,Rutgers,exact
+172,Cornell,Cornell Big Red,12,cornell,Cornell,exact
+108,Harvard,Harvard Crimson,12,harvard,Harvard,exact
+2,Auburn,Auburn Tigers,23,auburn,Auburn,exact
+93,Murray State,Murray State Racers,18,murray state,Murray St.,normalize
+16,Sacramento State,Sacramento State Hornets,9,sacramento state,Sacramento St.,normalize
+2837,East Texas A&M,East Texas A&M Lions,25,east texas a and m,East Texas A&M,exact
+2352,Loyola Maryland,Loyola Maryland Greyhounds,22,loyola maryland,Loyola MD,manual
+2363,Manhattan,Manhattan Jaspers,13,manhattan,Manhattan,exact
+2739,Green Bay,Green Bay Phoenix,45,green bay,Green Bay,exact
+77,Northwestern,Northwestern Wildcats,7,northwestern,Northwestern,exact
+2117,Central Michigan,Central Michigan Chippewas,14,central michigan,Central Michigan,exact
+6,South Alabama,South Alabama Jaguars,27,south alabama,South Alabama,exact
+276,Marshall,Marshall Thundering Herd,27,marshall,Marshall,exact
+2550,Seton Hall,Seton Hall Pirates,4,seton hall,Seton Hall,exact
+265,Washington State,Washington State Cougars,21,washington state,Washington St.,normalize
+322,Lafayette,Lafayette Leopards,22,lafayette,Lafayette,exact
+197,Oklahoma State,Oklahoma State Cowboys,8,oklahoma state,Oklahoma St.,normalize
+2885,NJIT,NJIT Highlanders,1,njit,NJIT,exact
+145,Ole Miss,Ole Miss Rebels,23,ole miss,Mississippi,manual
+2011,Alabama State,Alabama State Hornets,26,alabama state,Alabama St.,normalize
+2641,Texas Tech,Texas Tech Red Raiders,8,texas tech,Texas Tech,exact
+2628,TCU,TCU Horned Frogs,8,tcu,TCU,exact
+201,Oklahoma,Oklahoma Sooners,23,oklahoma,Oklahoma,exact
+2535,Samford,Samford Bulldogs,24,samford,Samford,exact
+264,Washington,Washington Huskies,7,washington,Washington,exact
+38,Colorado,Colorado Buffaloes,8,colorado,Colorado,exact
+269,Marquette,Marquette Golden Eagles,4,marquette,Marquette,exact
+41,UConn,UConn Huskies,4,uconn,Connecticut,manual
+399,UAlbany,UAlbany Great Danes,1,ualbany,Albany,manual
+328,Utah State,Utah State Aggies,21,utah state,Utah St.,normalize
+344,Mississippi State,Mississippi State Bulldogs,23,mississippi state,Mississippi St.,normalize
+36,Colorado State,Colorado State Rams,21,colorado state,Colorado St.,normalize
+139,Saint Louis,Saint Louis Billikens,3,saint louis,Saint Louis,exact
+130,Michigan,Michigan Wolverines,7,michigan,Michigan,exact
+99,LSU,LSU Tigers,23,lsu,LSU,exact
+2116,UCF,UCF Knights,8,ucf,UCF,exact
+305,DePaul,DePaul Blue Demons,4,depaul,DePaul,exact
+2752,Xavier,Xavier Musketeers,4,xavier,Xavier,exact
+2633,Tennessee,Tennessee Volunteers,23,tennessee,Tennessee,exact
+333,Alabama,Alabama Crimson Tide,23,alabama,Alabama,exact
+2132,Cincinnati,Cincinnati Bearcats,8,cincinnati,Cincinnati,exact
+277,West Virginia,West Virginia Mountaineers,8,west virginia,West Virginia,exact
+156,Creighton,Creighton Bluejays,4,creighton,Creighton,exact
+2210,Elon,Elon Phoenix,10,elon,Elon,exact
+2016,Alcorn State,Alcorn State Braves,26,alcorn state,Alcorn St.,normalize
+284,Stonehill,Stonehill Skyhawks,19,stonehill,Stonehill,exact
+135,Minnesota,Minnesota Golden Gophers,7,minnesota,Minnesota,exact
+2697,West Florida,West Florida Argonauts,46,west florida,West Florida,exact
+2501,Portland,Portland Pilots,29,portland,Portland,exact

@@ -1,0 +1,10 @@
+step,decision,rows_affected
+4,Skip games that are not completed.,0
+4,Drop a repeated game id.,0
+4,Use the Eastern date when it differs from the UTC date.,97
+5,Match an ESPN location to a Torvik team by normalizing the name.,19
+5,Apply a manual ESPN location to Torvik team fix.,7
+5,Leave a school unmatched when Torvik has no row.,1
+6,Mark both teams neutral when the game is at a neutral site.,88
+7,Skip players who did not play or whose stats list is empty.,1287
+7,Keep the scoreboard team score when player points do not add up to it.,1
