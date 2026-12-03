@@ -156,3 +156,9 @@ game_id,start_utc,completed,neutral_site,home_id,home_location,home_score,away_i
 401912712,2026-12-02T00:30Z,True,False,153,North Carolina,82,8,Arkansas,83,2026-12-02,2026-12-01,True
 401918973,2026-12-02T01:00Z,True,False,2567,SMU,98,2617,Stephen F. Austin,92,2026-12-02,2026-12-01,True
 401906808,2026-12-02T02:00Z,True,False,201,Oklahoma,62,183,Syracuse,66,2026-12-02,2026-12-01,True
+401920430,2026-12-03T00:15Z,True,False,258,Virginia,73,96,Kentucky,76,2026-12-03,2026-12-02,True
+401921647,2026-12-03T00:15Z,True,False,87,Notre Dame,67,238,Vanderbilt,82,2026-12-03,2026-12-02,True
+401906763,2026-12-03T02:15Z,True,False,2390,Miami,101,333,Alabama,68,2026-12-03,2026-12-02,True
+401918058,2026-12-03T02:00Z,True,False,254,Utah,74,25,California,78,2026-12-03,2026-12-02,True
+401920811,2026-12-03T02:15Z,True,False,245,Texas A&M,75,24,Stanford,72,2026-12-03,2026-12-02,True
+401906795,2026-12-03T02:15Z,True,False,344,Mississippi State,90,59,Georgia Tech,80,2026-12-03,2026-12-02,True
