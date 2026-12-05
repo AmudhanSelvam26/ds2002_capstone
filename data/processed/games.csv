@@ -162,3 +162,4 @@ game_id,start_utc,completed,neutral_site,home_id,home_location,home_score,away_i
 401918058,2026-12-03T02:00Z,True,False,254,Utah,74,25,California,78,2026-12-03,2026-12-02,True
 401920811,2026-12-03T02:15Z,True,False,245,Texas A&M,75,24,Stanford,72,2026-12-03,2026-12-02,True
 401906795,2026-12-03T02:15Z,True,False,344,Mississippi State,90,59,Georgia Tech,80,2026-12-03,2026-12-02,True
+401909569,2026-12-05T00:00Z,True,False,150,Duke,78,108,Harvard,46,2026-12-05,2026-12-04,True
