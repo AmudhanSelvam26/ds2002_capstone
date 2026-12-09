@@ -151,3 +151,12 @@ espn_id,location,display_name,conference_id,norm,torvik_team,match_how
 96,Kentucky,Kentucky Wildcats,23,kentucky,Kentucky,exact
 254,Utah,Utah Utes,8,utah,Utah,exact
 245,Texas A&M,Texas A&M Aggies,23,texas a and m,Texas A&M,exact
+2627,Tarleton State,Tarleton State Texans,30,tarleton state,Tarleton St.,normalize
+2168,Dayton,Dayton Flyers,3,dayton,Dayton,exact
+2349,UMass Lowell,UMass Lowell River Hawks,1,umass lowell,UMass Lowell,exact
+2330,Le Moyne,Le Moyne Dolphins,19,le moyne,Le Moyne,exact
+279,Pacific,Pacific Tigers,29,pacific,Pacific,exact
+2065,Bethune-Cookman,Bethune-Cookman Wildcats,26,bethune cookman,Bethune Cookman,normalize
+112358,Long Island University,Long Island University Sharks,19,long island university,,unmatched
+2142,Colgate,Colgate Raiders,22,colgate,Colgate,exact
+2636,UTSA,UTSA Roadrunners,62,utsa,UTSA,exact
