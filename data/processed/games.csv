@@ -184,3 +184,9 @@ game_id,start_utc,completed,neutral_site,home_id,home_location,home_score,away_i
 401909733,2026-12-09T00:00Z,True,False,154,Wake Forest,106,2261,Hampton,64,2026-12-09,2026-12-08,True
 401909721,2026-12-09T00:00Z,True,False,183,Syracuse,81,2142,Colgate,57,2026-12-09,2026-12-08,True
 401918974,2026-12-09T01:00Z,True,False,2567,SMU,103,2636,UTSA,46,2026-12-09,2026-12-08,True
+401909712,2026-12-09T23:00Z,True,True,221,Pittsburgh,59,277,West Virginia,93,2026-12-09,2026-12-09,False
+401920312,2026-12-10T00:00Z,True,False,59,Georgia Tech,71,2643,The Citadel,62,2026-12-10,2026-12-09,True
+401909558,2026-12-10T02:00Z,True,False,103,Boston College,80,111,Northeastern,58,2026-12-10,2026-12-09,True
+401920385,2026-12-11T00:00Z,True,False,259,Virginia Tech,83,2379,Maryland Eastern Shore,51,2026-12-11,2026-12-10,True
+401918060,2026-12-11T03:00Z,True,False,25,California,77,2545,SE Louisiana,62,2026-12-11,2026-12-10,True
+401918963,2026-12-12T00:00Z,True,False,152,NC State,80,2430,UNC Greensboro,49,2026-12-12,2026-12-11,True
