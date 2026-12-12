@@ -48,7 +48,7 @@ espn_id,location,display_name,conference_id,norm,torvik_team,match_how
 290,Georgia Southern,Georgia Southern Eagles,27,georgia southern,Georgia Southern,exact
 2193,East Tennessee State,East Tennessee State Buccaneers,24,east tennessee state,East Tennessee St.,normalize
 2747,Wofford,Wofford Terriers,24,wofford,Wofford,exact
-44,American University,American University Eagles,22,american university,American,manual
+44,American University,American University Eagles,22,american university,American,rule
 2653,Troy,Troy Trojans,27,troy,Troy,exact
 2473,Oakland,Oakland Golden Grizzlies,45,oakland,Oakland,exact
 2413,Morehead State,Morehead State Eagles,20,morehead state,Morehead St.,normalize
@@ -73,7 +73,7 @@ espn_id,location,display_name,conference_id,norm,torvik_team,match_how
 2565,SIU Edwardsville,SIU Edwardsville Cougars,20,siu edwardsville,SIU Edwardsville,exact
 120,Maryland,Maryland Terrapins,7,maryland,Maryland,exact
 2453,North Alabama,North Alabama Lions,30,north alabama,North Alabama,exact
-357,Texas A&M-Corpus Christi,Texas A&M-Corpus Christi Islanders,25,texas a and m corpus christi,Texas A&M Corpus Chris,manual
+357,Texas A&M-Corpus Christi,Texas A&M-Corpus Christi Islanders,25,texas a and m corpus christi,Texas A&M Corpus Chris,rule
 46,Georgetown,Georgetown Hoyas,4,georgetown,Georgetown,exact
 2086,Butler,Butler Bulldogs,4,butler,Butler,exact
 116,Mount St. Mary's,Mount St. Mary's Mountaineers,13,mount state marys,Mount St. Mary's,exact
@@ -101,7 +101,7 @@ espn_id,location,display_name,conference_id,norm,torvik_team,match_how
 93,Murray State,Murray State Racers,18,murray state,Murray St.,normalize
 16,Sacramento State,Sacramento State Hornets,9,sacramento state,Sacramento St.,normalize
 2837,East Texas A&M,East Texas A&M Lions,25,east texas a and m,East Texas A&M,exact
-2352,Loyola Maryland,Loyola Maryland Greyhounds,22,loyola maryland,Loyola MD,manual
+2352,Loyola Maryland,Loyola Maryland Greyhounds,22,loyola maryland,Loyola MD,rule
 2363,Manhattan,Manhattan Jaspers,13,manhattan,Manhattan,exact
 2739,Green Bay,Green Bay Phoenix,45,green bay,Green Bay,exact
 77,Northwestern,Northwestern Wildcats,7,northwestern,Northwestern,exact
@@ -123,7 +123,7 @@ espn_id,location,display_name,conference_id,norm,torvik_team,match_how
 38,Colorado,Colorado Buffaloes,8,colorado,Colorado,exact
 269,Marquette,Marquette Golden Eagles,4,marquette,Marquette,exact
 41,UConn,UConn Huskies,4,uconn,Connecticut,manual
-399,UAlbany,UAlbany Great Danes,1,ualbany,Albany,manual
+399,UAlbany,UAlbany Great Danes,1,ualbany,Albany,rule
 328,Utah State,Utah State Aggies,21,utah state,Utah St.,normalize
 344,Mississippi State,Mississippi State Bulldogs,23,mississippi state,Mississippi St.,normalize
 36,Colorado State,Colorado State Rams,21,colorado state,Colorado St.,normalize
@@ -157,8 +157,8 @@ espn_id,location,display_name,conference_id,norm,torvik_team,match_how
 2330,Le Moyne,Le Moyne Dolphins,19,le moyne,Le Moyne,exact
 279,Pacific,Pacific Tigers,29,pacific,Pacific,exact
 2065,Bethune-Cookman,Bethune-Cookman Wildcats,26,bethune cookman,Bethune Cookman,normalize
-112358,Long Island University,Long Island University Sharks,19,long island university,,unmatched
+112358,Long Island University,Long Island University Sharks,19,long island university,LIU,rule
 2142,Colgate,Colgate Raiders,22,colgate,Colgate,exact
 2636,UTSA,UTSA Roadrunners,62,utsa,UTSA,exact
-2545,SE Louisiana,SE Louisiana Lions,25,se louisiana,,unmatched
+2545,SE Louisiana,SE Louisiana Lions,25,se louisiana,Southeastern Louisiana,rule
 2430,UNC Greensboro,UNC Greensboro Spartans,24,unc greensboro,UNC Greensboro,exact
