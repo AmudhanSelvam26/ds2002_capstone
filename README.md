@@ -82,7 +82,7 @@ The written answers for Questions 1–6 are in `notebooks/team_notebook.ipynb`, 
 
 The reflection is the last section of that notebook. It has a heading and a TODO for each of the five questions: the crosswalk, a pipeline decision, trust, your numbers and Torvik's, and teamwork.
 
-Re-run the notebook from the top after a new pull, then update the written answers if the lists change. The December 9 database is newer than an answer that still says December 5.
+The written answers match the December 12 ratings snapshot and games through December 11. Re-run the notebook from the top after a new pull, then update the written answers if the lists change.
 
 ## Presentation
 
