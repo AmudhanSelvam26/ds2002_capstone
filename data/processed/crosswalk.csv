@@ -162,3 +162,6 @@ espn_id,location,display_name,conference_id,norm,torvik_team,match_how
 2636,UTSA,UTSA Roadrunners,62,utsa,UTSA,exact
 2545,SE Louisiana,SE Louisiana Lions,25,se louisiana,Southeastern Louisiana,rule
 2430,UNC Greensboro,UNC Greensboro Spartans,24,unc greensboro,UNC Greensboro,exact
+45,George Washington,George Washington Revolutionaries,3,george washington,George Washington,exact
+194,Ohio State,Ohio State Buckeyes,7,ohio state,Ohio St.,normalize
+27,UC Riverside,UC Riverside Highlanders,9,uc riverside,UC Riverside,exact
