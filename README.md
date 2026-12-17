@@ -10,14 +10,14 @@ Which ACC men's basketball teams are as good as their records, and which ones ha
 
 ## Sources
 
-Both sources were pulled on December 9, 2026. The script saves each download and skips a file that is already on disk.
+Both sources were pulled on December 14, 2026. The script saves each download and skips a file that is already on disk.
 
 | Source | URL | What was pulled |
 | --- | --- | --- |
-| Bart Torvik team ratings | https://barttorvik.com/2027_team_results.csv | One CSV per download date in `data/raw/torvik/`. Snapshots in `acc.db`: 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-05, and 2026-12-09. The URL always returns the current ratings, so older files are kept and not overwritten. |
-| ESPN men's college basketball | Scoreboard: `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=2&dates={YYYYMMDD}&limit=200`. Box score: `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event={event_id}` | ACC scoreboards (`groups=2`) from November 1, 2026 through December 8, 2026, one JSON file per date in `data/raw/scoreboard/`. A summary JSON is saved for each finished game in `data/raw/summary/`. |
+| Bart Torvik team ratings | https://barttorvik.com/2027_team_results.csv | One CSV per download date in `data/raw/torvik/`. Snapshots in `acc.db`: 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-05, 2026-12-09, 2026-12-12, and 2026-12-14. The URL always returns the current ratings, so older files are kept and not overwritten. |
+| ESPN men's college basketball | Scoreboard: `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=2&dates={YYYYMMDD}&limit=200`. Box score: `https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event={event_id}` | ACC scoreboards (`groups=2`) from November 1, 2026 through December 13, 2026, one JSON file per date in `data/raw/scoreboard/`. A summary JSON is saved for each finished game in `data/raw/summary/`. |
 
-The December 9 database has 185 games (November 1 through December 8), ratings for every Division I team on each snapshot, and the 18 ACC teams.
+The December 14 database has 204 games (November 1 through December 13), ratings for every Division I team on each snapshot, and the 18 ACC teams.
 
 ## Setup
 
@@ -50,7 +50,7 @@ Restart the kernel and run every cell once before the final commit. The first ce
 | `team_games` | team in a game (`game_id`, `espn_id`) | opponent, `site`, points, margin, shooting, rebounds, turnovers, assists, steals, blocks, possessions. The date stays on `games`. |
 | `player_games` | player in a game (`game_id`, `athlete_id`) | `espn_team_id`, `player_name`, `minutes`, `points`, `rebounds`, `assists`, `steals`, `blocks`, `turnovers` |
 
-On the December 9 load: `teams` 161, `team_crosswalk` 320, `ratings` 2190, `games` 185, `team_games` 370, `player_games` 4029.
+On the December 14 load: `teams` 166, `team_crosswalk` 331, `ratings` 2920, `games` 204, `team_games` 408, `player_games` 4436.
 
 ## API
 
@@ -58,12 +58,12 @@ Live site: https://amudhan0526.pythonanywhere.com
 
 Interactive docs: https://amudhan0526.pythonanywhere.com/docs
 
-The app is `api/main_acc.py`. It only reads `acc.db`. It does not call Torvik or ESPN. Free PythonAnywhere cannot reach ESPN, so a new morning pull is run on a laptop, `acc.db` is uploaded again, and the site is reloaded.
+The app is `api/main.py`. It only reads `acc.db`. It does not call Torvik or ESPN. Free PythonAnywhere cannot reach ESPN, so a new morning pull is run on a laptop, `acc.db` is uploaded again, and the site is reloaded.
 
 Run it locally:
 
 ```bash
-uvicorn api.main_acc:app --reload
+uvicorn api.main:app --reload
 ```
 
 Docs are then at http://127.0.0.1:8000/docs. There is no route at `/`.
@@ -81,7 +81,7 @@ Docs are then at http://127.0.0.1:8000/docs. There is no route at `/`.
 The written answers for Questions 1–6 are in `notebooks/team_notebook.ipynb`, next to the queries and Charts 1–4. Those answers describe one full run of that notebook: every finished game saved so far, and the newest Torvik snapshot, except Question 6, which uses the newest snapshot dated strictly before each game. Chart 4 calls `GET /leaders?stat=points` on https://amudhan0526.pythonanywhere.com.
 
 
-The written answers match the December 14 ratings snapshot and games through December 13.
+The written answers match the December 14 ratings snapshot and games through December 13. The reflection is the last section of that notebook.
 
 ## Presentation
 

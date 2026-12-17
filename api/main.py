@@ -25,7 +25,7 @@ def database_path():
     for path in DATABASE_CANDIDATES:
         if os.path.isfile(path):
             return path
-    raise FileNotFoundError("acc.db not found next to main_acc.py or in the project folder")
+    raise FileNotFoundError("acc.db not found next to main.py or in the project folder")
 
 
 def connect():
