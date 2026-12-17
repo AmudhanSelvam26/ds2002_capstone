@@ -86,4 +86,6 @@ The written answers match the December 14 ratings snapshot and games through Dec
 
 ## Presentation
 
-Video link: add the link here before submitting on Canvas. The video is at most 8 minutes, every member speaks, it includes a live call to the API above, and the link opens without a login.
+Video link: https://drive.google.com/file/d/1FNlWNvgFpEZ5L_cbQBbHDMEvByd4j6n9/view?usp=sharing
+
+Slideshow link: https://docs.google.com/presentation/d/1vayhDSTAJQ7ornX1PEK5koINzscclGqyVpDCx3YfR6g/edit?usp=sharing
