@@ -80,9 +80,8 @@ Docs are then at http://127.0.0.1:8000/docs. There is no route at `/`.
 
 The written answers for Questions 1–6 are in `notebooks/team_notebook.ipynb`, next to the queries and Charts 1–4. Those answers describe one full run of that notebook: every finished game saved so far, and the newest Torvik snapshot, except Question 6, which uses the newest snapshot dated strictly before each game. Chart 4 calls `GET /leaders?stat=points` on https://amudhan0526.pythonanywhere.com.
 
-The reflection is the last section of that notebook. It has a heading and a TODO for each of the five questions: the crosswalk, a pipeline decision, trust, your numbers and Torvik's, and teamwork.
 
-The written answers match the December 14 ratings snapshot and games through December 13. Re-run the notebook from the top after a new pull, then update the written answers if the lists change.
+The written answers match the December 14 ratings snapshot and games through December 13.
 
 ## Presentation
 
